@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore our services at Shree Ashirwad Restaurant - Dine-in, family seating, North Indian veg food, thali meals, and more.">
+    <title>Our Services | Shree Ashirwad Restaurant</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .menu-section {
+            background: white;
+            padding: 5rem 0;
+        }
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        .menu-category {
+            background: var(--secondary-cream);
+            padding: 2rem;
+            border-radius: 15px;
+        }
+        .menu-category h3 {
+            color: var(--accent-brown);
+            margin-bottom: 1.5rem;
+            font-size: 1.5rem;
+        }
+        .menu-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 0.8rem 0;
+            border-bottom: 1px dashed #ccc;
+        }
+        .menu-item:last-child {
+            border-bottom: none;
+        }
+        .menu-item-name {
+            color: var(--text-dark);
+        }
+        .menu-item-price {
+            color: var(--primary-orange);
+            font-weight: bold;
+        }
+        .service-detail-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: var(--shadow-soft);
+            margin-bottom: 2rem;
+        }
+        .service-detail-card h3 {
+            color: var(--accent-brown);
+            margin-bottom: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">🍽️</span>
+                Shree Ashirwad
+            </a>
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html" class="active">Services</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" style="height: 60vh;">
+        <div class="hero-bg-zoom"></div>
+        <div class="hero-content">
+            <h1>Our Services</h1>
+            <p>Delicious vegetarian cuisine with exceptional service</p>
+        </div>
+    </section>
+
+    <!-- Dining Services -->
+    <section class="why-choose-us reveal">
+        <div class="container">
+            <div class="section-title">
+                <h2>Dining Experience</h2>
+                <p>Comfortable and hygienic dining for everyone</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🍴</div>
+                    <h3>Dine-In Service</h3>
+                    <p>Enjoy your meals in our clean and comfortable restaurant</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">👨‍👩‍👧‍👦</div>
+                    <h3>Family Seating</h3>
+                    <p>Spacious arrangements perfect for family gatherings</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🌿</div>
+                    <h3>Comfortable Environment</h3>
+                    <p>Peaceful ambiance for a relaxing meal experience</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Food Offerings -->
+    <section class="popular-dishes reveal" id="menu">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Food Menu</h2>
+                <p>Authentic North Indian vegetarian delicacies</p>
+            </div>
+            <div class="menu-grid">
+                <div class="menu-category">
+                    <h3>🍛 Main Course</h3>
+                    <div class="menu-item">
+                        <span class="menu-item-name">Paneer Butter Masala</span>
+                        <span class="menu-item-price">₹180</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="menu-item-name">Shahi Paneer</span>
+                        <span class="menu-item-price">₹190</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="menu-item-name">Dal Tadka</span>
+                        <span class="menu-item-price">₹140</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="menu-item-name">Dal Makhani</span>
+                        <span class="menu-item-price">₹160</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="menu-item-name">Mixed Veg Curry</span>
+                        <span class="menu-item-price">₹150</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="menu-item-name">Aloo Gobi</span>
+                        <span class="menu-item-price">₹130</span>
+                    </div>
+                </div>
+                <div class="menu-category">
+                    <h3>🍚 Thali & Combos</h3>
+                    <div class="menu-item">
+                        <span class="menu-item-name">Veg Thali (Regular)</span>
+                        <span class="menu-item-price">₹220</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="menu-item-name">Special Thali</span>
+                        <span class="menu-item-price">₹280</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="menu-item-name">Family Thali (4 persons)</span>
+                        <span class="menu-item-price">₹850</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="menu-item-name">Lunch Special</span>
+                        <span class="menu-item-price">₹180</span>
+                    </div>
+                </div>
+                <div class="menu-category">
+                    <h3>🫓 Breads & Rice</h3>
+                    <div class="menu-item">
+                        <span class="menu-item-name">Butter Roti</span>
+                        <span class="menu-item-price">₹25</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="menu-item-name">Tandoori Roti</span>
+                        <span class="menu-item-price">₹20</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="menu-item-name">Naan (Plain)</span>
+                        <span class="menu-item-price">₹35</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="menu-item-name">Butter Naan</span>
+                        <span class="menu-item-price">₹45</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="menu-item-name">Jeera Rice</span>
+                        <span class="menu-item-price">₹120</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="menu-item-name">Steamed Rice</span>
+                        <span class="menu-item-price">₹80</span>
+                    </div>
+                </div>
+                <div class="menu-category">
+                    <h3>🥗 Snacks & Beverages</h3>
+                    <div class="menu-item">
+                        <span class="menu-item-name">Samosa (2 pcs)</span>
+                        <span class="menu-item-price">₹40</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="menu-item-name">Kachori</span>
+                        <span class="menu-item-price">₹35</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="menu-item-name">Pakora Plate</span>
+                        <span class="menu-item-price">₹80</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="menu-item-name">Masala Chai</span>
+                        <span class="menu-item-price">₹20</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="menu-item-name">Cold Coffee</span>
+                        <span class="menu-item-price">₹60</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="menu-item-name">Fresh Lime Soda</span>
+                        <span class="menu-item-price">₹40</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Features -->
+    <section class="why-choose-us reveal">
+        <div class="container">
+            <div class="section-title">
+                <h2>Special Features</h2>
+                <p>What makes us stand out</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Quick Service</h3>
+                    <p>Fast and efficient service to save your valuable time</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💰</div>
+                    <h3>Affordable Pricing</h3>
+                    <p>Quality food at prices that suit every budget</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🧽</div>
+                    <h3>Clean Kitchen</h3>
+                    <p>Spotless kitchen maintained with highest hygiene standards</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎉</div>
+                    <h3>Small Gatherings</h3>
+                    <p>Perfect venue for small family functions and celebrations</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Details -->
+    <section class="about-preview reveal">
+        <div class="container">
+            <div class="section-title">
+                <h2>Why Families Love Us</h2>
+            </div>
+            <div class="service-detail-card">
+                <h3>🌟 Pure Vegetarian Promise</h3>
+                <p>We are a 100% vegetarian restaurant. Every ingredient is carefully selected and verified to ensure purity. You can dine with complete peace of mind knowing that our food adheres to strict vegetarian standards.</p>
+            </div>
+            <div class="service-detail-card">
+                <h3>👨‍🍳 Expert Chefs</h3>
+                <p>Our experienced chefs bring years of expertise in North Indian cuisine. They prepare each dish with traditional methods, authentic spices, and a touch of love that you can taste in every bite.</p>
+            </div>
+            <div class="service-detail-card">
+                <h3>🏠 Perfect for Travelers</h3>
+                <p>Located on the highway in Julwania, we're the ideal stop for travelers. Enjoy a hot, fresh meal in a clean environment before continuing your journey. Our quick service ensures minimal waiting time.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-banner">
+        <div class="container">
+            <h2>Ready to Taste the Difference?</h2>
+            <p style="margin-bottom: 2rem; opacity: 0.9;">Visit us today or call to place your order</p>
+            <a href="tel:+919876543210" class="btn btn-secondary">Call Now to Order</a>
+            <a href="contact.html" class="btn btn-secondary">Visit Us</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Shree Ashirwad Restaurant</h3>
+                    <p>Pure vegetarian food made with love and care for families in Julwania and beyond.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About Us</a>
+                    <a href="services.html">Services</a>
+                    <a href="gallery.html">Gallery</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Julwania, Barwani (MP)</p>
+                    <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+                    <p><i class="fas fa-clock"></i> 10:00 AM - 10:00 PM</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Shree Ashirwad Restaurant. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/919876543210" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Mobile Call Button -->
+    <a href="tel:+919876543210" class="mobile-call-btn">
+        <i class="fas fa-phone"></i>
+    </a>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

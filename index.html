@@ -2,416 +2,246 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>HOT AI STUDIO</title>
-    <script src="https://cdn.tailwindcss.com"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Shree Ashirwad Restaurant - Pure vegetarian food in Julwania, Barwani. Hygienic, family-friendly dining with affordable prices and quick service.">
+    <meta name="keywords" content="vegetarian restaurant, Julwania, Barwani, pure veg, family dining, Indian food">
+    <title>Shree Ashirwad Restaurant | Pure Veg Restaurant in Julwania</title>
+    <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.7.0/styles/atom-one-dark.min.css">
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.7.0/highlight.min.js"></script>
-
-    <style>
-        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
-
-        body {
-            height: 100dvh;
-            width: 100vw;
-            overflow: hidden;
-            display: flex;
-            background-color: #0a0a0a;
-            color: #e5e5e5;
-            font-family: 'Inter', sans-serif;
-        }
-        
-        ::-webkit-scrollbar { width: 5px; height: 5px; }
-        ::-webkit-scrollbar-track { background: #111; }
-        ::-webkit-scrollbar-thumb { background: #f97316; border-radius: 10px; }
-        ::-webkit-scrollbar-thumb:hover { background: #ea580c; }
-
-        .preview-iframe {
-            width: 100%;
-            height: 100%;
-            border: none;
-            background: white;
-            border-radius: 8px;
-        }
-
-        .orange-gradient {
-            background: linear-gradient(135deg, #f97316 0%, #ea580c 100%);
-        }
-
-        #codeDisplay {
-            font-family: 'Fira Code', monospace;
-            font-size: 13px;
-        }
-
-        .active-project {
-            background: rgba(249, 115, 22, 0.1) !important;
-            border-left: 3px solid #f97316 !important;
-        }
-
-        .sidebar-transition {
-            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-        }
-    </style>
 </head>
-<body class="bg-black">
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">🍽️</span>
+                Shree Ashirwad
+            </a>
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
 
-    <!-- Sidebar Section -->
-    <aside class="w-72 bg-[#0a0a0a] border-r border-white/5 flex flex-col flex-shrink-0 sidebar-transition h-full" id="sidebar">
-        <div class="p-5 border-b border-white/5">
-            <div class="flex items-center justify-between mb-6">
-                <div class="flex items-center gap-2">
-                    <div class="w-10 h-10 orange-gradient rounded-xl flex items-center justify-center shadow-lg shadow-orange-600/20">
-                        <i class="fa-solid fa-fire-flame-curved text-black text-xl"></i>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg-zoom"></div>
+        <div class="hero-content">
+            <h1>Pure Veg Taste, Made with Love</h1>
+            <p>Experience hygienic and delicious meals for your family in Julwania</p>
+            <a href="services.html#menu" class="btn btn-primary">View Menu</a>
+            <a href="contact.html" class="btn btn-secondary">Visit Us Today</a>
+        </div>
+    </section>
+
+    <!-- Quick Highlights Strip -->
+    <section class="highlights-strip reveal">
+        <div class="highlights-grid">
+            <div class="highlight-card">
+                <div class="highlight-icon">🌱</div>
+                <h3>100% Vegetarian</h3>
+                <p>Pure vegetarian food prepared with care</p>
+            </div>
+            <div class="highlight-card">
+                <div class="highlight-icon">👨‍👩‍👧‍👦</div>
+                <h3>Family Friendly</h3>
+                <p>Perfect environment for family dining</p>
+            </div>
+            <div class="highlight-card">
+                <div class="highlight-icon">⚡</div>
+                <h3>Fast Service</h3>
+                <p>Quick and efficient service always</p>
+            </div>
+            <div class="highlight-card">
+                <div class="highlight-icon">💰</div>
+                <h3>Affordable Prices</h3>
+                <p>Quality food at budget-friendly rates</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Preview -->
+    <section class="about-preview reveal">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Welcome to Shree Ashirwad Restaurant</h3>
+                    <p>Located in the heart of Julwania, Barwani, we serve authentic vegetarian cuisine that brings families together. Our commitment to hygiene, quality ingredients, and exceptional taste has made us a favorite among locals and travelers alike.</p>
+                    <p>Whether you're looking for a quick meal or a leisurely family dinner, our warm ambiance and delicious food will make every visit memorable.</p>
+                    <a href="about.html" class="btn btn-primary">Know More About Us</a>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&h=600&fit=crop" alt="Restaurant Interior">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Dishes Section -->
+    <section class="popular-dishes reveal">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Popular Dishes</h2>
+                <p>Handpicked favorites loved by our customers</p>
+            </div>
+            <div class="dishes-grid">
+                <div class="dish-card">
+                    <div class="dish-image">
+                        <img src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=600&h=400&fit=crop" alt="Paneer Butter Masala">
                     </div>
-                    <h1 class="font-bold text-lg tracking-tighter uppercase">Hot <span class="text-orange-500">Studio</span></h1>
-                </div>
-                <button onclick="toggleSidebar()" class="text-gray-500 hover:text-white">
-                    <i class="fa-solid fa-xmark text-lg"></i>
-                </button>
-            </div>
-            <button onclick="resetProject()" class="w-full orange-gradient hover:opacity-90 text-black font-bold py-3 rounded-xl flex items-center justify-center gap-2 transition-all">
-                <i class="fa-solid fa-plus text-sm"></i> New Project
-            </button>
-        </div>
-
-        <div class="flex-1 overflow-y-auto p-4 space-y-2" id="projectList">
-            <!-- Project items will be injected here -->
-        </div>
-
-        <div class="p-4 border-t border-white/5 flex flex-col gap-2">
-            <button onclick="toggleSettings()" class="w-full flex items-center gap-3 text-gray-500 hover:text-orange-500 p-2.5 rounded-lg transition-all text-sm">
-                <i class="fa-solid fa-sliders"></i>
-                <span>Studio Configurations</span>
-            </button>
-        </div>
-    </aside>
-
-    <!-- Main Content -->
-    <main class="flex-1 flex flex-col h-full min-w-0 bg-[#050505]">
-        <header class="h-16 bg-[#0a0a0a] border-b border-white/5 flex items-center justify-between px-6 flex-shrink-0">
-            <div class="flex items-center gap-4">
-                <button onclick="toggleSidebar()" class="text-orange-500 p-2">
-                    <i class="fa-solid fa-bars-staggered"></i>
-                </button>
-            </div>
-            
-            <div class="flex bg-white/5 rounded-xl p-1 border border-white/10">
-                <button onclick="setView('preview')" id="btnPreview" class="px-4 py-1.5 rounded-lg text-[11px] font-bold bg-orange-500 text-black transition-all">PREVIEW</button>
-                <button onclick="setView('code')" id="btnCode" class="px-4 py-1.5 rounded-lg text-[11px] font-bold text-gray-400 hover:text-white transition-all">SOURCE CODE</button>
-            </div>
-
-            <button onclick="downloadCode()" class="w-9 h-9 flex items-center justify-center rounded-lg bg-white/5 border border-white/10 text-orange-500 hover:bg-orange-500 hover:text-black transition-all">
-                <i class="fa-solid fa-download"></i>
-            </button>
-        </header>
-
-        <!-- Viewport Area -->
-        <div class="flex-1 relative overflow-hidden p-4">
-            <div id="viewPreview" class="w-full h-full absolute inset-4 z-10">
-                <div class="w-full h-full rounded-xl overflow-hidden border border-white/5 shadow-2xl bg-white">
-                    <iframe id="previewFrame" class="preview-iframe"></iframe>
-                </div>
-                <div id="emptyState" class="absolute inset-0 flex items-center justify-center text-center p-6 bg-[#050505]">
-                    <div class="flex flex-col items-center">
-                         <div class="w-16 h-16 orange-gradient rounded-2xl flex items-center justify-center mb-4 shadow-xl shadow-orange-500/10">
-                            <i class="fa-solid fa-bolt text-2xl text-black"></i>
-                        </div>
-                        <h2 class="text-xl font-bold text-white uppercase italic">Hot AI Studio</h2>
-                        <p class="text-gray-600 text-xs mt-2">All sessions are automatically persistent. Select a project to resume or start fresh.</p>
-                    </div>
-                </div>
-            </div>
-
-            <div id="viewCode" class="w-full h-full absolute inset-4 hidden bg-[#0d0d0d] rounded-xl border border-white/5 overflow-auto">
-                <pre class="p-6"><code id="codeDisplay" class="language-html"></code></pre>
-            </div>
-
-            <div id="loader" class="absolute inset-0 bg-black/90 backdrop-blur-md z-50 flex flex-col items-center justify-center hidden">
-                <div class="w-12 h-12 border-2 border-orange-500/20 border-t-orange-500 rounded-full animate-spin"></div>
-                <p class="mt-4 text-orange-500 font-bold text-[10px] tracking-widest uppercase">Processing your request...</p>
-            </div>
-        </div>
-
-        <!-- Input Area -->
-        <footer class="p-4 bg-[#0a0a0a] border-t border-white/5 flex flex-col gap-2">
-            <div id="fileIndicator" class="hidden flex items-center gap-2 px-3 py-1 bg-white/5 rounded-lg w-fit border border-white/10">
-                <i class="fa-solid fa-file-code text-orange-500 text-xs"></i>
-                <span id="fileName" class="text-xs text-gray-300"></span>
-                <button onclick="clearFile()" class="text-gray-500 hover:text-white ml-2"><i class="fa-solid fa-xmark text-xs"></i></button>
-            </div>
-
-            <div class="max-w-4xl w-full mx-auto flex gap-3">
-                <div class="relative flex-1 flex items-center gap-2 bg-white/5 border border-white/10 rounded-xl px-2">
-                    <button onclick="document.getElementById('fileInput').click()" class="p-2 text-gray-500 hover:text-orange-500 transition-colors">
-                        <i class="fa-solid fa-paperclip"></i>
-                    </button>
-                    <input type="file" id="fileInput" class="hidden" accept=".html,.txt,.js,.css" onchange="handleFileSelect(event)">
-                    
-                    <textarea id="promptInput" class="w-full bg-transparent text-white px-2 py-3 focus:outline-none resize-none h-[50px] text-sm placeholder:text-gray-600" placeholder="Describe your next masterpiece... history is auto-saved." onkeydown="if(event.key === 'Enter' && !event.shiftKey) { event.preventDefault(); generateSite(); }"></textarea>
-                </div>
-                <button onclick="generateSite()" class="orange-gradient text-black font-bold rounded-xl px-6 transition-all hover:scale-105 active:scale-95 shadow-lg shadow-orange-600/20">
-                    <i class="fa-solid fa-wand-magic-sparkles"></i>
-                </button>
-            </div>
-        </footer>
-    </main>
-
-    <!-- Settings Modal -->
-    <div id="settingsModal" class="fixed inset-0 bg-black/95 z-[110] hidden flex items-center justify-center p-6">
-        <div class="bg-[#111] border border-white/10 rounded-2xl w-full max-w-md p-6">
-            <div class="flex justify-between items-center mb-6">
-                <h3 class="font-bold text-orange-500 uppercase text-xs tracking-widest">Studio Config</h3>
-                <button onclick="toggleSettings()" class="text-gray-500 hover:text-white"><i class="fa-solid fa-xmark"></i></button>
-            </div>
-            <div class="space-y-4">
-                <div>
-                    <label class="block text-[10px] text-gray-500 uppercase font-black mb-1.5 tracking-wider font-bold">OpenRouter API Key</label>
-                    <input type="password" id="settingKey" class="w-full bg-black border border-white/10 rounded-xl p-3 text-sm text-gray-300 outline-none focus:border-orange-500" placeholder="Enter sk-or- key">
-                </div>
-                <div>
-                    <label class="block text-[10px] text-gray-500 uppercase font-black mb-1.5 tracking-wider font-bold">Model Endpoint</label>
-                    <input type="text" id="settingModel" class="w-full bg-black border border-white/10 rounded-xl p-3 text-sm text-gray-300 outline-none focus:border-orange-500" value="google/gemini-2.0-flash-exp:free">
-                </div>
-                <button onclick="saveSettings()" class="w-full orange-gradient text-black py-3 rounded-xl font-bold text-sm mt-2 transition-transform active:scale-95">SYNC SETTINGS</button>
-            </div>
-        </div>
-    </div>
-
-    <script>
-        const API_URL = "https://openrouter.ai/api/v1/chat/completions";
-        const SYSTEM_PROMPT = "You are HOT AI STUDIO. Output ONLY full valid index.html code with Tailwind CSS. No markdown. No explanations. Start with <!DOCTYPE html>. Use English for all content.";
-        
-        // State
-        let currentCode = "";
-        let uploadedFileContent = "";
-        let activeChatId = null;
-        let chatHistory = []; 
-        let isSidebarOpen = true;
-
-        const els = {
-            input: document.getElementById('promptInput'),
-            previewFrame: document.getElementById('previewFrame'),
-            codeDisplay: document.getElementById('codeDisplay'),
-            viewPreview: document.getElementById('viewPreview'),
-            viewCode: document.getElementById('viewCode'),
-            btnPreview: document.getElementById('btnPreview'),
-            btnCode: document.getElementById('btnCode'),
-            emptyState: document.getElementById('emptyState'),
-            loader: document.getElementById('loader'),
-            modal: document.getElementById('settingsModal'),
-            projectList: document.getElementById('projectList'),
-            sidebar: document.getElementById('sidebar'),
-            sKey: document.getElementById('settingKey'),
-            sModel: document.getElementById('settingModel'),
-            fileIndicator: document.getElementById('fileIndicator'),
-            fileName: document.getElementById('fileName')
-        };
-
-        window.onload = () => {
-            els.sKey.value = localStorage.getItem('ai_builder_key') || "";
-            els.sModel.value = localStorage.getItem('ai_builder_model') || "google/gemini-2.0-flash-exp:free";
-            renderProjectList();
-            
-            // Auto-load last project if exists
-            const projects = getProjects();
-            if(projects.length > 0) {
-                loadProject(projects[0].id);
-            }
-        };
-
-        // --- Helper: Local Storage ---
-        function getProjects() {
-            return JSON.parse(localStorage.getItem('ai_builder_projects') || "[]");
-        }
-
-        function saveProjects(projects) {
-            localStorage.setItem('ai_builder_projects', JSON.stringify(projects));
-        }
-
-        // --- UI Logic ---
-        function toggleSidebar() {
-            isSidebarOpen = !isSidebarOpen;
-            els.sidebar.style.marginLeft = isSidebarOpen ? "0" : "-288px";
-            els.sidebar.style.opacity = isSidebarOpen ? "1" : "0";
-        }
-
-        function toggleSettings() { els.modal.classList.toggle('hidden'); }
-
-        function saveSettings() {
-            localStorage.setItem('ai_builder_key', els.sKey.value);
-            localStorage.setItem('ai_builder_model', els.sModel.value);
-            toggleSettings();
-        }
-
-        function setView(mode) {
-            const isCode = mode === 'code';
-            els.viewPreview.classList.toggle('hidden', isCode);
-            els.viewCode.classList.toggle('hidden', !isCode);
-            els.btnPreview.className = `px-4 py-1.5 rounded-lg text-[11px] font-bold transition-all ${!isCode ? 'bg-orange-500 text-black' : 'text-gray-400 hover:text-white'}`;
-            els.btnCode.className = `px-4 py-1.5 rounded-lg text-[11px] font-bold transition-all ${isCode ? 'bg-orange-500 text-black' : 'text-gray-400 hover:text-white'}`;
-            if(isCode && currentCode) {
-                els.codeDisplay.textContent = currentCode;
-                hljs.highlightElement(els.codeDisplay);
-            }
-        }
-
-        function handleFileSelect(e) {
-            const file = e.target.files[0];
-            if(!file) return;
-            const reader = new FileReader();
-            reader.onload = (event) => {
-                uploadedFileContent = event.target.result;
-                els.fileName.textContent = file.name;
-                els.fileIndicator.classList.remove('hidden');
-                if(file.name.endsWith('.html')) updateOutput(uploadedFileContent);
-            };
-            reader.readAsText(file);
-        }
-
-        function clearFile() {
-            uploadedFileContent = "";
-            document.getElementById('fileInput').value = "";
-            els.fileIndicator.classList.add('hidden');
-        }
-
-        function updateOutput(html) {
-            currentCode = html;
-            els.previewFrame.srcdoc = html;
-            els.emptyState.classList.add('hidden');
-            const match = html.match(/<title>(.*?)<\/title>/i);
-            return (match && match[1]) ? match[1] : "Untitled Masterpiece";
-        }
-
-        // --- Core: AI Generation & Storage ---
-        async function generateSite() {
-            const prompt = els.input.value.trim();
-            const apiKey = els.sKey.value.trim();
-
-            if (!prompt && !uploadedFileContent) return;
-            if (!apiKey) return toggleSettings();
-
-            els.loader.classList.remove('hidden');
-
-            // Construct Message History
-            let messages = [{ role: "system", content: SYSTEM_PROMPT }, ...chatHistory];
-            if(uploadedFileContent) {
-                messages.push({ role: "user", content: "Context File provided: " + uploadedFileContent });
-            }
-            messages.push({ role: "user", content: prompt });
-
-            try {
-                const response = await fetch(API_URL, {
-                    method: "POST",
-                    headers: { 
-                        "Content-Type": "application/json", 
-                        "Authorization": `Bearer ${apiKey}`,
-                        "X-Title": "Hot AI Studio"
-                    },
-                    body: JSON.stringify({ model: els.sModel.value, messages: messages })
-                });
-
-                const data = await response.json();
-                if(data.error) throw new Error(data.error.message);
-
-                let result = data.choices[0]?.message?.content || "";
-                result = result.replace(/```html/gi, '').replace(/```/g, '').trim();
-                
-                if (result) {
-                    const title = updateOutput(result);
-                    
-                    // Update current session history
-                    chatHistory.push({ role: "user", content: prompt });
-                    chatHistory.push({ role: "assistant", content: result });
-                    
-                    // Save to persistent storage
-                    saveToProjectHistory(title, result, chatHistory);
-                    
-                    els.input.value = "";
-                    clearFile();
-                }
-            } catch (e) { 
-                alert("Error: " + e.message); 
-            } finally { 
-                els.loader.classList.add('hidden'); 
-            }
-        }
-
-        function saveToProjectHistory(name, code, history) {
-            let projects = getProjects();
-            const id = activeChatId || Date.now();
-            
-            // Remove existing version of the same project to move it to the top
-            projects = projects.filter(p => p.id !== id);
-            
-            projects.unshift({ 
-                id: id, 
-                name: name, 
-                code: code,
-                history: history,
-                updatedAt: new Date().toISOString()
-            });
-
-            // Limit history to 50 items
-            saveProjects(projects.slice(0, 50));
-            activeChatId = id;
-            renderProjectList();
-        }
-
-        function renderProjectList() {
-            const projects = getProjects();
-            els.projectList.innerHTML = projects.map(p => `
-                <div onclick="loadProject(${p.id})" class="group p-3 rounded-xl cursor-pointer hover:bg-white/5 transition-all mb-1 ${activeChatId === p.id ? 'active-project' : 'border border-transparent'}">
-                    <div class="flex items-center justify-between">
-                        <div class="flex flex-col min-w-0 pr-2">
-                            <span class="text-[11px] font-bold truncate text-gray-200">${p.name}</span>
-                            <span class="text-[9px] text-gray-600 uppercase font-bold">${new Date(p.updatedAt).toLocaleDateString()}</span>
-                        </div>
-                        <button onclick="deleteProject(${p.id}, event)" class="opacity-0 group-hover:opacity-100 text-gray-700 hover:text-red-500 transition-all p-1">
-                            <i class="fa-solid fa-trash-can text-[10px]"></i>
-                        </button>
+                    <div class="dish-info">
+                        <h3>Paneer Butter Masala</h3>
+                        <p>Creamy tomato gravy with soft paneer cubes</p>
+                        <span class="dish-price">₹180</span>
                     </div>
                 </div>
-            `).join('') || '<div class="text-[10px] text-center text-gray-700 py-10 tracking-widest uppercase">No Projects Yet</div>';
-        }
+                <div class="dish-card">
+                    <div class="dish-image">
+                        <img src="https://images.unsplash.com/photo-1546833999-b9f581602b70?w=600&h=400&fit=crop" alt="Dal Tadka">
+                    </div>
+                    <div class="dish-info">
+                        <h3>Dal Tadka</h3>
+                        <p>Yellow lentils tempered with aromatic spices</p>
+                        <span class="dish-price">₹140</span>
+                    </div>
+                </div>
+                <div class="dish-card">
+                    <div class="dish-image">
+                        <img src="https://images.unsplash.com/photo-1596797038530-2c107229654b?w=600&h=400&fit=crop" alt="Veg Thali">
+                    </div>
+                    <div class="dish-info">
+                        <h3>Veg Thali</h3>
+                        <p>Complete meal with roti, rice, dal, sabzi & more</p>
+                        <span class="dish-price">₹220</span>
+                    </div>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 3rem;">
+                <a href="services.html#menu" class="btn btn-primary">Explore Full Menu</a>
+            </div>
+        </div>
+    </section>
 
-        function loadProject(id) {
-            const projects = getProjects();
-            const p = projects.find(item => item.id === id);
-            if(p) {
-                activeChatId = id;
-                chatHistory = [...p.history]; 
-                updateOutput(p.code);
-                renderProjectList();
-                setView('preview');
-            }
-        }
+    <!-- Why Choose Us -->
+    <section class="why-choose-us reveal">
+        <div class="container">
+            <div class="section-title">
+                <h2>Why Choose Us</h2>
+                <p>We promise an exceptional dining experience</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">✨</div>
+                    <h3>Hygienic Kitchen</h3>
+                    <p>Clean and sanitized cooking environment</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🥬</div>
+                    <h3>Fresh Ingredients</h3>
+                    <p>Daily sourced fresh vegetables and spices</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🪑</div>
+                    <h3>Comfortable Seating</h3>
+                    <p>Spacious and clean dining area</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">😊</div>
+                    <h3>Friendly Staff</h3>
+                    <p>Courteous and attentive service</p>
+                </div>
+            </div>
+        </div>
+    </section>
 
-        function deleteProject(id, e) {
-            e.stopPropagation();
-            let projects = getProjects();
-            saveProjects(projects.filter(p => p.id !== id));
-            if(activeChatId === id) resetProject();
-            renderProjectList();
-        }
+    <!-- Customer Reviews -->
+    <section class="reviews reveal">
+        <div class="container">
+            <div class="section-title">
+                <h2>What Our Customers Say</h2>
+                <p>Real feedback from satisfied diners</p>
+            </div>
+            <div class="reviews-carousel">
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Best veg food in Julwania! The paneer dishes are absolutely delicious and the service is very quick."</p>
+                    <p class="review-author">- Rajesh Kumar</p>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Perfect for family dinner. Clean environment and tasty food. My kids love their thali!"</p>
+                    <p class="review-author">- Priya Sharma</p>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">★★★★☆</div>
+                    <p class="review-text">"Great stop during our highway journey. Affordable prices and homely taste. Highly recommended!"</p>
+                    <p class="review-author">- Amit Patel</p>
+                </div>
+            </div>
+        </div>
+    </section>
 
-        function resetProject() {
-            activeChatId = null;
-            chatHistory = [];
-            currentCode = "";
-            els.previewFrame.srcdoc = "";
-            els.emptyState.classList.remove('hidden');
-            renderProjectList();
-        }
+    <!-- CTA Banner -->
+    <section class="cta-banner">
+        <div class="container">
+            <h2>Hungry? Visit Us Today!</h2>
+            <a href="contact.html" class="btn btn-secondary">Get Directions</a>
+        </div>
+    </section>
 
-        function downloadCode() {
-            if(!currentCode) return;
-            const blob = new Blob([currentCode], { type: 'text/html' });
-            const a = document.createElement('a');
-            a.href = URL.createObjectURL(blob);
-            a.download = `hot-studio-export.html`;
-            a.click();
-        }
-    </script>
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Shree Ashirwad Restaurant</h3>
+                    <p>Pure vegetarian food made with love and care for families in Julwania and beyond.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About Us</a>
+                    <a href="services.html">Services</a>
+                    <a href="gallery.html">Gallery</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Julwania, Barwani (MP)</p>
+                    <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+                    <p><i class="fas fa-clock"></i> 10:00 AM - 10:00 PM</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Shree Ashirwad Restaurant. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/919876543210" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Mobile Call Button -->
+    <a href="tel:+919876543210" class="mobile-call-btn">
+        <i class="fas fa-phone"></i>
+    </a>
+
+    <script src="js/main.js"></script>
 </body>
 </html>
